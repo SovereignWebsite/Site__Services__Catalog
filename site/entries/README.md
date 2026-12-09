@@ -8,7 +8,7 @@ Each service in the catalogue is one folder, `site/entries/<slug>/`, holding thr
 | `entry.md` | The same entry for people: what the buyer gets, what is handed over, the evidence, who makes it. |
 | `replicate.md` | How anyone makes this service again, from these files and the vaults they name, without any one session or provider. |
 
-The list of entries is [index.json](index.json); the page people read is [index.html](index.html).
+The list of entries is [index.json](index.json); the page people read is [index.html](index.html). Both, and each entry's index.html, are rendered from the entry.json files by `python3 tools/build-entries.py` (plain Python, no packages): run it after any change to an entry.
 
 ## Fields of entry.json
 
@@ -35,7 +35,7 @@ The list of entries is [index.json](index.json); the page people read is [index.
 - Evidence links are read at source before an entry moves past `drafted`.
 - Roles, never names of people.
 - Text, links and vault references only: media go to vaults.
-- First entries are the ones Dinis picks (F-0031); none are drafted yet.
+- First entries are the ones Dinis picks (F-0031): security review and vCISO pack (9 Dec 2026).
 
 ## Backup
 

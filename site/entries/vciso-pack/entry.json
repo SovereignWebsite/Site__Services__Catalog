@@ -1,0 +1,51 @@
+{
+  "slug": "vciso-pack",
+  "title": "vCISO pack",
+  "one_line": "A virtual CISO role packaged as deliverables: the templates and security policies a company needs, handed over so a retained security lead can run them.",
+  "kind": "retained role",
+  "contents": [
+    "Proposed, not yet made: a set of security policy templates",
+    "Proposed, not yet made: templates for the recurring work a security lead runs (registers, reviews, reports)",
+    "Proposed, drawing on existing work: Cyber Essentials readiness (the standard as linked data and its readiness tools)",
+    "Proposed, drawing on existing work: agent behaviour policies, for companies that run AI agents",
+    "Proposed, drawing on existing work: the security review as a recurring check",
+    "replicate.md: how anyone makes the pack again"
+  ],
+  "evidence": [
+    {
+      "ref": "Dinis's words, F-0031 context (relayed, not read at source by the filer)",
+      "url": "https://github.com/SovereignWeb-Site/Site__Factory/blob/dev/requests/F-0031/request.json",
+      "checked": "2026-12-09",
+      "note": "\"VCISO, VCTO ... package that up as these sort of deliverables ... give them all the templates and all the security policies\"."
+    },
+    {
+      "ref": "Cyber Essentials product (a building block)",
+      "url": "https://cyber-essentials.standards.sovereignweb.site/",
+      "checked": "2026-12-09"
+    },
+    {
+      "ref": "Factory service page: Agent Behaviour Policies (a building block)",
+      "url": "https://sovereignweb-site.github.io/Site__Factory/services/agent-behaviour-policies/",
+      "checked": "2026-12-09"
+    },
+    {
+      "ref": "Catalogue entry: Security review (a building block)",
+      "url": "https://catalog.services.sovereignweb.site/entries/security-review/entry.json"
+    }
+  ],
+  "replicate": "replicate.md",
+  "who_makes_it": [
+    "A retained security lead (the vCISO, a human role)",
+    "Security cell agents (draft templates and policies, keep them current)",
+    "The catalogue agent (keeps the entry and its evidence)",
+    "The Factory's owner (signs off the exact version)"
+  ],
+  "home": null,
+  "articles": [
+    "Proposed: What a vCISO pack hands over, and what stays a person's job"
+  ],
+  "price": "beta, no price",
+  "status": "idea",
+  "vault_refs": [],
+  "updated": "2026-12-09T16:44Z"
+}
