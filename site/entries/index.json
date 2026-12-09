@@ -12,6 +12,24 @@
       "path": "/entries/security-review/"
     },
     {
+      "slug": "skills-with-teams",
+      "title": "Skills with teams",
+      "one_line": "A popular skill (or a product's connectors) plugged into a team of agents with role definitions and behaviour policies, so it is locked down to what it should do, set up for the buyer's use case.",
+      "kind": "deliverable pack",
+      "status": "idea",
+      "price": "beta, no price",
+      "path": "/entries/skills-with-teams/"
+    },
+    {
+      "slug": "villagers",
+      "title": "Villagers: from vibe-coded to enterprise",
+      "one_line": "Cells and services that take something vibe-coded (\"a salad of HTML, a salad of stuff\") and refactor it into a more enterprise, more secure version, in the same environment.",
+      "kind": "repository",
+      "status": "idea",
+      "price": "beta, no price",
+      "path": "/entries/villagers/"
+    },
+    {
       "slug": "vciso-pack",
       "title": "vCISO pack",
       "one_line": "A virtual CISO role packaged as deliverables: the templates and security policies a company needs, handed over so a retained security lead can run them.",
@@ -22,5 +40,5 @@
     }
   ],
   "note": "First entries picked by Dinis, 9 Dec 2026 ~16:38 UTC: security review and vCISO pack.",
-  "updated": "2026-12-09T16:45Z"
+  "updated": "2026-12-09T20:11Z"
 }

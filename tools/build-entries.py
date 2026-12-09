@@ -80,6 +80,8 @@ def main():
 <p>Each service is one entry: what the buyer gets, what is handed over, the past work that shows it, who makes it, and how anyone can make it again. Every service is beta, with no price.</p>
 <h2>Entries</h2>
 <ul class="plain">{rows}</ul>
+<h2>Ideas being shaped</h2>
+<ul class="plain"><li><a href="../ideas/skills-with-teams/">Skills with teams</a>: a skill plus a team of agents, locked down for a use case.</li></ul>
 <h2>How an entry is made</h2>
 <ul class="plain">
 <li>One folder per service, with <code>entry.json</code>, <code>entry.md</code> and <code>replicate.md</code>: <a href="README.md">the shape</a> and <a href="entry.schema.json">its schema</a>.</li>
