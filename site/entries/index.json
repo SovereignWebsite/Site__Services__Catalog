@@ -1,0 +1,7 @@
+{
+  "about": "The service catalogue's entries (F-0031). Each entry is site/entries/<slug>/ with entry.json, entry.md and replicate.md; shape in entry.schema.json and README.md.",
+  "price_rule": "beta, no price",
+  "entries": [],
+  "note": "No entries yet: the first ones are those Dinis picks.",
+  "updated": "2026-12-09T16:36Z"
+}

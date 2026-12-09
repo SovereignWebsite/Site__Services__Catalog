@@ -23,4 +23,5 @@ This file is for AI agents and the people using them. The site is https://catalo
 - Use this site with AI: https://catalog.services.sovereignweb.site/agents/
 - Start here (for the owner): https://catalog.services.sovereignweb.site/start/
 - How this site was made: https://catalog.services.sovereignweb.site/admin/
+- The service entries: https://catalog.services.sovereignweb.site/entries/ (list for tools: https://catalog.services.sovereignweb.site/entries/index.json)
 - The agents that work on this site: https://catalog.services.sovereignweb.site/data/agents.json
