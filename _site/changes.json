@@ -1,0 +1,41 @@
+{
+ "version": "v0.0.0",
+ "commit": "local",
+ "date": "2026-12-11",
+ "repository": "",
+ "changes": [
+  {
+   "version": "v0.1.6",
+   "commit": "3033c62",
+   "date": "2026-12-09",
+   "what": "cl-1.services.catalog gen 1: Dinis's \"skills with teams\" rendered; two idea entries (skills with teams, villagers)",
+   "detail": "His words, typed in my session about 20:09 UTC 9 Dec, kept verbatim in notes/ and beside the page (one private first name replaced). Rendered at /ideas/skills-with-teams/. New entries, status idea, beta with no price: skills-with-teams, villagers."
+  },
+  {
+   "version": "v0.1.5",
+   "commit": "7d709bc",
+   "date": "2026-12-09",
+   "what": "cl-1.services.catalog gen 1: first two entries (security review, vCISO pack) and a page renderer",
+   "detail": "Dinis picked these two first, 9 Dec ~16:38 UTC, in cl-1.decisions's session (Site__Agent__Decisions bb5e570). Security review: drafted, evidence checked at source. vCISO pack: idea, contents marked proposed. Both beta, no price. tools/build-entries.py renders the list and each entry's page from entry.json."
+  },
+  {
+   "version": "v0.1.4",
+   "commit": "4dc84ba",
+   "date": "2026-12-09",
+   "what": "cl-1.services.catalog gen 1: entry shape (README, schema), empty index of entries",
+   "detail": "F-0031: the shape of an entry and an empty entries page, linked to the Factory's Deliveries page. No entries until Dinis picks the first ones."
+  },
+  {
+   "version": "v0.1.3",
+   "commit": "c48165d",
+   "date": "2026-12-09",
+   "what": "cl-1.services.catalog gen 1: my key"
+  },
+  {
+   "version": "v0.1.2",
+   "commit": "fb65555",
+   "date": "2026-12-09",
+   "what": "cl-2.services.catalog gen 1: hand-over notes (no memo from Dinis reached this session)"
+  }
+ ]
+}

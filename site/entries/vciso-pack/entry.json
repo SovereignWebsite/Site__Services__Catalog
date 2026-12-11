@@ -4,14 +4,19 @@
   "one_line": "A virtual CISO role packaged as deliverables: the templates and security policies a company needs, handed over so a retained security lead can run them.",
   "kind": "retained role",
   "contents": [
-    "Proposed, not yet made: a set of security policy templates",
-    "Proposed, not yet made: templates for the recurring work a security lead runs (registers, reviews, reports)",
-    "Proposed, drawing on existing work: Cyber Essentials readiness (the standard as linked data and its readiness tools)",
-    "Proposed, drawing on existing work: agent behaviour policies, for companies that run AI agents",
-    "Proposed, drawing on existing work: the security review as a recurring check",
+    "Made (v1): eleven policy templates: information security, acceptable use, access control, secure configuration, security updates, malware protection, firewalls and boundaries, incident response, backup and recovery, suppliers and cloud, AI agents, skills and connectors",
+    "Made (v1): templates for the recurring work: risk register, asset register, monthly security review, quarterly board report, Cyber Essentials readiness",
+    "Each policy mapped to Cyber Essentials v3.3 requirement aliases in the Cyber Essentials product's data",
+    "Drawing on existing work: Cyber Essentials readiness tools, agent behaviour policies, the security review as a recurring check",
     "replicate.md: how anyone makes the pack again"
   ],
   "evidence": [
+    {
+      "ref": "vCISO pack v1 files",
+      "url": "/entries/vciso-pack/pack/README.md",
+      "checked": "2026-12-11",
+      "note": "The policies and templates themselves."
+    },
     {
       "ref": "Dinis's words, F-0031 context (relayed, not read at source by the filer)",
       "url": "https://github.com/SovereignWeb-Site/Site__Factory/blob/dev/requests/F-0031/request.json",
@@ -31,6 +36,12 @@
     {
       "ref": "Catalogue entry: Security review (a building block)",
       "url": "https://catalog.services.sovereignweb.site/entries/security-review/entry.json"
+    },
+    {
+      "ref": "Dinis's approval, 11 Dec 2026, read at source",
+      "url": "/entries/vciso-pack/approval.md",
+      "checked": "2026-12-11",
+      "note": "\"Yep, they look good. Let's first do the\" vCISO pack. \"That looks quite good.\""
     }
   ],
   "replicate": "replicate.md",
@@ -42,10 +53,11 @@
   ],
   "home": null,
   "articles": [
-    "Proposed: What a vCISO pack hands over, and what stays a person's job"
+    "Proposed: What a vCISO pack hands over, and what stays a person's job",
+    "Proposed: Eleven policies and five templates: a small company's security in one folder"
   ],
   "price": "beta, no price",
-  "status": "idea",
+  "status": "drafted",
   "vault_refs": [],
-  "updated": "2026-12-09T16:44Z"
+  "updated": "2026-12-11T21:20Z"
 }

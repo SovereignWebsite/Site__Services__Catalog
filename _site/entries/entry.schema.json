@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://catalog.services.sovereignweb.site/entries/entry.schema.json",
+  "title": "Service catalogue entry",
+  "description": "One service in the catalogue (F-0031). See README.md next to this file.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "title", "one_line", "kind", "contents", "evidence", "replicate", "who_makes_it", "home", "articles", "price", "status", "updated"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "title": {"type": "string", "minLength": 1},
+    "one_line": {"type": "string", "minLength": 1, "description": "What the buyer gets, in one sentence."},
+    "kind": {"enum": ["deliverable pack", "repository", "retained role", "media piece"]},
+    "contents": {"type": "array", "items": {"type": "string"}, "description": "Files, templates and policies handed over."},
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ref", "url"],
+        "properties": {
+          "ref": {"type": "string", "description": "An F number, a delivery repository or a Pages link."},
+          "url": {"type": "string", "format": "uri"},
+          "checked": {"type": "string", "description": "UTC date the link was read at source; absent means not yet checked."},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "replicate": {"type": "string", "description": "Path of this entry's replicate.md."},
+    "who_makes_it": {"type": "array", "items": {"type": "string"}, "description": "Roles only, never names."},
+    "home": {"type": ["string", "null"], "description": "Its own repository once Dinis names it."},
+    "articles": {"type": "array", "items": {"type": "string"}},
+    "price": {"const": "beta, no price"},
+    "status": {"enum": ["idea", "drafted", "has evidence", "ready to show", "live"]},
+    "vault_refs": {"type": "array", "items": {"type": "string"}, "description": "Vault references for media; media never go in Git."},
+    "updated": {"type": "string", "description": "UTC time from date -u."}
+  }
+}

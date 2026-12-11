@@ -1,0 +1,44 @@
+{
+  "slug": "villagers",
+  "title": "Villagers: from vibe-coded to enterprise",
+  "one_line": "Cells and services that take something vibe-coded (\"a salad of HTML, a salad of stuff\") and refactor it into a more enterprise, more secure version, in the same environment.",
+  "kind": "repository",
+  "contents": [
+    "Proposed, not yet made: a review of the vibe-coded original, what it does and what it reaches",
+    "Proposed, not yet made: the refactored version as a repository the buyer keeps",
+    "Proposed, drawing on existing work: behaviour policies and a security review for the result",
+    "replicate.md: how anyone does the same refactor"
+  ],
+  "evidence": [
+    {
+      "ref": "Dinis's words, 9 Dec 2026, read at source",
+      "url": "/ideas/skills-with-teams/words.md",
+      "checked": "2026-12-09",
+      "note": "\"a whole villager set of sort of cells and services, which are basically when you start to take what was vibe coded and you start to package it up\"."
+    },
+    {
+      "ref": "Dinis, 11 Dec 2026: to be talked about publicly",
+      "url": "/entries/vciso-pack/approval.md",
+      "checked": "2026-12-11",
+      "note": "\"the villages concept is, yes, absolutely, stuff we should be talking publicly\"."
+    },
+    {
+      "ref": "Catalogue entry: Security review (a building block)",
+      "url": "https://catalog.services.sovereignweb.site/entries/security-review/"
+    }
+  ],
+  "replicate": "replicate.md",
+  "who_makes_it": [
+    "Developer agents in a cell (refactor and test)",
+    "A security reviewer role (checks the result)",
+    "The Factory's owner (signs off the exact version)"
+  ],
+  "home": null,
+  "articles": [
+    "Proposed: From vibe-coded to villager: keeping what works, making it safe"
+  ],
+  "price": "beta, no price",
+  "status": "idea",
+  "vault_refs": [],
+  "updated": "2026-12-11T21:20Z"
+}

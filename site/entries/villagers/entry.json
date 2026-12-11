@@ -17,6 +17,12 @@
       "note": "\"a whole villager set of sort of cells and services, which are basically when you start to take what was vibe coded and you start to package it up\"."
     },
     {
+      "ref": "Dinis, 11 Dec 2026: to be talked about publicly",
+      "url": "/entries/vciso-pack/approval.md",
+      "checked": "2026-12-11",
+      "note": "\"the villages concept is, yes, absolutely, stuff we should be talking publicly\"."
+    },
+    {
       "ref": "Catalogue entry: Security review (a building block)",
       "url": "https://catalog.services.sovereignweb.site/entries/security-review/"
     }
@@ -34,5 +40,5 @@
   "price": "beta, no price",
   "status": "idea",
   "vault_refs": [],
-  "updated": "2026-12-09T20:12Z"
+  "updated": "2026-12-11T21:20Z"
 }

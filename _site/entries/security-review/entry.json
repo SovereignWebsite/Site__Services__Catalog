@@ -1,0 +1,73 @@
+{
+  "slug": "security-review",
+  "title": "Security review",
+  "one_line": "A report of findings and fixes from passive checks of a site or estate you own, made only with your written consent, with UK Cyber Essentials readiness as one lens. Not a certification.",
+  "kind": "deliverable pack",
+  "contents": [
+    "A vault holding the report of findings and fixes, with Cyber Essentials readiness as one lens",
+    "The request: who asked, their words verbatim, and the input",
+    "The prompts used, verbatim, and every model used with its parameters",
+    "Everything made on the way, and the flow of what was made, step by step",
+    "replicate.md: how anyone makes the review again",
+    "For the Cyber Essentials lens: the standard as linked data and the readiness tools (readiness check, evidence tracker, renewals) from the Cyber Essentials product"
+  ],
+  "evidence": [
+    {
+      "ref": "Factory service page: Security review",
+      "url": "https://sovereignweb-site.github.io/Site__Factory/services/security-review/",
+      "checked": "2026-12-09",
+      "note": "Defines the service: passive checks, written consent first, never a certification, beta with no price."
+    },
+    {
+      "ref": "F-0026 (Cyber Essentials delivery)",
+      "url": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0026",
+      "checked": "2026-12-09",
+      "note": "Phase 1 Asked: the delivery wrapping the Cyber Essentials work is filed but not yet made; no delivery repository yet."
+    },
+    {
+      "ref": "Cyber Essentials product site",
+      "url": "https://cyber-essentials.standards.sovereignweb.site/",
+      "checked": "2026-12-09"
+    },
+    {
+      "ref": "SovereignWebsite/Site__Standards__Cyber-Essentials (dev 77f25f6)",
+      "url": "https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials",
+      "checked": "2026-12-09",
+      "note": "The standard as linked data, data builders, readiness tools, designs; docs/handover.md."
+    },
+    {
+      "ref": "Cyber Essentials cell site",
+      "url": "https://cyber-essentials.security.cells.sovereignweb.site/",
+      "checked": "2026-12-09"
+    },
+    {
+      "ref": "SovereignWebsite/AgileCell__Security__Cyber-Essentials (dev cd3404f)",
+      "url": "https://github.com/SovereignWebsite/AgileCell__Security__Cyber-Essentials",
+      "checked": "2026-12-09",
+      "note": "Plan, board, decisions, costs; delivery drafts in docs/delivery/ (scope, contents, replicate)."
+    },
+    {
+      "ref": "Dinis's review, 11 Dec 2026, read at source",
+      "url": "/entries/vciso-pack/approval.md",
+      "checked": "2026-12-11",
+      "note": "\"Yep, they look good.\""
+    }
+  ],
+  "replicate": "replicate.md",
+  "who_makes_it": [
+    "Factory conductor (owns the request and the flow)",
+    "Security cell agents (run the passive checks and write the findings)",
+    "A second agent (checks the result against the definition of done)",
+    "The site or estate owner (gives written consent first)",
+    "The Factory's owner (signs off the exact version)"
+  ],
+  "home": null,
+  "articles": [
+    "Proposed: What a passive security review is, and what it is not",
+    "Proposed: Cyber Essentials as data: readiness you can check yourself"
+  ],
+  "price": "beta, no price",
+  "status": "ready to show",
+  "vault_refs": [],
+  "updated": "2026-12-11T21:20Z"
+}

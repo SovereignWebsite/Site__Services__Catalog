@@ -1,6 +1,6 @@
 # Security review
 
-**Status:** drafted · **Kind:** deliverable pack · **Price:** beta, no price
+**Status:** ready to show (reviewed by Dinis, 11 Dec 2026) · **Kind:** deliverable pack · **Price:** beta, no price
 
 A report of findings and fixes from passive checks of a site or estate you own, made only with your written consent, with UK Cyber Essentials readiness as one lens. Not a certification.
 

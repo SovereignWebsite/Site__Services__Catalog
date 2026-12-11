@@ -7,9 +7,18 @@
       "title": "Security review",
       "one_line": "A report of findings and fixes from passive checks of a site or estate you own, made only with your written consent, with UK Cyber Essentials readiness as one lens. Not a certification.",
       "kind": "deliverable pack",
-      "status": "drafted",
+      "status": "ready to show",
       "price": "beta, no price",
       "path": "/entries/security-review/"
+    },
+    {
+      "slug": "vciso-pack",
+      "title": "vCISO pack",
+      "one_line": "A virtual CISO role packaged as deliverables: the templates and security policies a company needs, handed over so a retained security lead can run them.",
+      "kind": "retained role",
+      "status": "drafted",
+      "price": "beta, no price",
+      "path": "/entries/vciso-pack/"
     },
     {
       "slug": "skills-with-teams",
@@ -28,17 +37,8 @@
       "status": "idea",
       "price": "beta, no price",
       "path": "/entries/villagers/"
-    },
-    {
-      "slug": "vciso-pack",
-      "title": "vCISO pack",
-      "one_line": "A virtual CISO role packaged as deliverables: the templates and security policies a company needs, handed over so a retained security lead can run them.",
-      "kind": "retained role",
-      "status": "idea",
-      "price": "beta, no price",
-      "path": "/entries/vciso-pack/"
     }
   ],
   "note": "First entries picked by Dinis, 9 Dec 2026 ~16:38 UTC: security review and vCISO pack.",
-  "updated": "2026-12-09T20:11Z"
+  "updated": "2026-12-11T21:14Z"
 }
